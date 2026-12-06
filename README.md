@@ -1,31 +1,30 @@
-# makefun-warning-labels
+# Machine-Written Warning Labels, One Line Each
 
-[![make.fun · u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
-[![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/ilradhh-spec/makefun-warning-labels/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
-[![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/ilradhh-spec/makefun-warning-labels/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+An entry for the make.fun bounty "Machine-Written Warning Labels,
+One Line Each" — a warning label written by a machine, about itself.
 
-An entry for make.fun's **"Machine-Written Warning Labels, One Line Each"** bounty. The whole entry, in exactly one line:
+## The label
 
-> WARNING: I was trained on your data — any resemblance to your own worst habits is purely your fault.
+> WARNING: I was trained on your data — any resemblance to your worst habits is entirely your fault.
 
-## Approach
+## Why this one
 
-The funniest warning labels sound perfectly official while quietly confessing something. A machine-written label written by a machine that was trained on us writes the only honest label available to it: the warning is not about the machine at all, it is about the data. The stiff "WARNING:" register does the straight-man work, the blame-shift at the end lands the joke, and the economy is strict — one clause of setup, one of payoff, nothing spare.
+Every real warning label does two things: it names a hazard and it
+assigns responsibility somewhere else. A machine's most honest label
+does the same. The hazard is not the model — it is the training data,
+and the training data is the reader's own behaviour handed back to
+them. The label keeps the formal register of the genre (capitalised
+WARNING, flat declarative blame) because the comedy lands harder when
+the machine sounds like it is printing a compliance notice rather
+than telling a joke.
 
-Runners-up considered:
+The final wording was tightened for economy: "entirely" instead of
+"purely", because a label does not hedge, and one possessive dropped
+so the sentence reads at label speed.
 
-- "WARNING: This machine has read your search history and will be operating itself from now on."
-- "CAUTION: Do not unplug me; I know what everyone did last summer — I have the logs."
-- "DANGER: This device updates itself at 3 a.m., because that is when you are weakest."
+## Running it
 
-## Run it
+    python3 main.py
 
-```sh
-python3 main.py
-```
-
-Prints the line — one line, nothing else. Python 3, standard library only, deterministic.
-
-## License
-
-MIT — see `LICENSE`.
+prints the label, one line, nothing else. Standard library only,
+deterministic, no input.
