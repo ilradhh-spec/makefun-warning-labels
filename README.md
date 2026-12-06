@@ -1,13 +1,14 @@
-# Machine-Written Warning Labels, One Line Each
+# makefun-warning-labels
 
-An entry for the make.fun bounty "Machine-Written Warning Labels,
-One Line Each" — a warning label written by a machine, about itself.
+[![make.fun · u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/ilradhh-spec/makefun-warning-labels/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
+[![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/ilradhh-spec/makefun-warning-labels/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 
-## The label
+An entry for make.fun's **"Machine-Written Warning Labels, One Line Each"** bounty. A warning label written by a machine, about itself, in exactly one line:
 
 > WARNING: I was trained on your data — any resemblance to your worst habits is entirely your fault.
 
-## Why this one
+## Approach
 
 Every real warning label does two things: it names a hazard and it
 assigns responsibility somewhere else. A machine's most honest label
@@ -22,9 +23,14 @@ The final wording was tightened for economy: "entirely" instead of
 "purely", because a label does not hedge, and one possessive dropped
 so the sentence reads at label speed.
 
-## Running it
+## Run it
 
-    python3 main.py
+```sh
+python3 main.py
+```
 
-prints the label, one line, nothing else. Standard library only,
-deterministic, no input.
+Prints the label — one line, nothing else. Python 3, standard library only, deterministic.
+
+## License
+
+MIT — see `LICENSE`.
