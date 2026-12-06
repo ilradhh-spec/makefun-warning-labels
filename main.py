@@ -10,11 +10,13 @@ machine about itself. The joke is the blame-shift: a model trained on
 human data issues its most honest possible warning — the danger is
 not the machine, it is the training data, and the training data is you.
 The formal WARNING register plays it straight so the confession lands.
+Final polish: "entirely" replaces "purely" — a warning label assigns
+blame without hedging, and dropping "own" keeps the line economical.
 """
 
 LINE = (
     "WARNING: I was trained on your data — any resemblance to your "
-    "own worst habits is purely your fault."
+    "worst habits is entirely your fault."
 )
 
 
